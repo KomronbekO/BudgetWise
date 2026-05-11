@@ -1,0 +1,29 @@
+# Build outputs (match at any depth, including app/build/)
+build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+
+# IDE
+*.iml
+.idea/
+*.iws
+*.ipr
+
+# Local config
+local.properties
+captures/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated APKs / AABs
+*.apk
+*.aab
+*.ap_
+
+# Firebase config — must NOT be committed
+app/google-services.json

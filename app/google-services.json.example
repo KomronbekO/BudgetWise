@@ -1,0 +1,19 @@
+{
+  "_comment": "Replace this file with the real google-services.json downloaded from your Firebase project (Project Settings -> Your apps -> Android app). Rename it to google-services.json (no .example suffix). The real file MUST NOT be committed to a public repository - it is already excluded by .gitignore.",
+  "project_info": {
+    "project_number": "REPLACE_ME",
+    "project_id": "REPLACE_ME",
+    "storage_bucket": "REPLACE_ME.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "REPLACE_ME",
+        "android_client_info": {
+          "package_name": "com.example.budgetwise"
+        }
+      },
+      "api_key": [{ "current_key": "REPLACE_ME" }]
+    }
+  ]
+}
